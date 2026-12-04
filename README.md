@@ -23,11 +23,11 @@
 
 实时网络采集需要 Npcap。打开“设置 → 实时采集 → Npcap 网络采集组件”检查是否已安装：
 
-- 附带安装程序的构建可点击“一键安装”，确认系统权限后按官方向导完成安装，再重新检查。
-- 未附带安装程序时，从 [Npcap 官网](https://npcap.com/#download)下载 **Npcap installer**。安装选项通常保持默认，无需另装 Wireshark 或 TShark。
+- 点击“下载并安装”，客户端从 [Npcap 官网下载 1.90](https://npcap.com/dist/npcap-1.90.exe)，校验通过后打开官方安装向导。确认系统权限并按向导完成安装，再重新检查。
+- 也可从 [Npcap 官网](https://npcap.com/#download)手动下载 **Npcap installer**。安装选项通常保持默认，无需另装 Wireshark 或 TShark。
 - 更新驱动前停止采集；安装器要求重启 Windows 时，重启后再绑定游戏。客户端安装和卸载不会自动安装或移除驱动。
 
-Npcap 免费安装程序的公开再分发需要另行授权，因此不同构建是否包含该程序，以随包说明和设置页为准。[Npcap 许可说明](https://npcap.com/guide/index.html#npcap-license)
+客户端安装版和便携版均不附带 Npcap 安装程序，只有主动点击后才下载。Npcap 的安装与使用遵循其[官方许可](https://npcap.com/guide/index.html#npcap-license)。
 
 ## 使用与更新
 
