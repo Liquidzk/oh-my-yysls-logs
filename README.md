@@ -17,6 +17,8 @@
 | `oh-my-yysls-logs-v版本号-win-x64-setup.exe` | 按向导安装，自动创建桌面与开始菜单快捷方式，支持覆盖升级与标准卸载 |
 | `oh-my-yysls-logs-v版本号-win-x64.zip` | 完整解压到任意可写目录后运行 `oh-my-yysls-logs.exe`（请勿只单独拖出单个 EXE 运行） |
 
+需要转换为 YyslsLogs 0.5.0 上传格式时，另行下载 Release 中的 `oh-my-yysls-logs-converter-v版本号-win-x64.zip`，使用方式见包内 README；客户端本体不含转换器。
+
 - 界面需要系统具备 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)（Windows 11 默认已内置）。
 - 从旧版本升级时，请先完全退出旧客户端再安装或完整解压新版，原有的设置、收藏和历史记录会自动保留。
 
